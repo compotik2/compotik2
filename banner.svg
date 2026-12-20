@@ -1,0 +1,347 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="compotik2 Japanese Sunset Neon Banner">
+  <defs>
+    <!-- Dusk Sunset Sky Gradient -->
+    <linearGradient id="sunsetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090517"/>
+      <stop offset="30%" stop-color="#1b0a33"/>
+      <stop offset="56%" stop-color="#56144f"/>
+      <stop offset="76%" stop-color="#b8295c"/>
+      <stop offset="92%" stop-color="#f26b3a"/>
+      <stop offset="100%" stop-color="#ffb74d"/>
+    </linearGradient>
+
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff099"/>
+      <stop offset="32%" stop-color="#ffc14d"/>
+      <stop offset="66%" stop-color="#ff5d73"/>
+      <stop offset="100%" stop-color="#c91882"/>
+    </linearGradient>
+
+    <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9955" stop-opacity="0.62"/>
+      <stop offset="45%" stop-color="#ff2e88" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090517" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e1640"/>
+      <stop offset="28%" stop-color="#1e0b2e"/>
+      <stop offset="100%" stop-color="#070412"/>
+    </linearGradient>
+
+    <linearGradient id="fujiGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b123d"/>
+      <stop offset="100%" stop-color="#120721"/>
+    </linearGradient>
+
+    <linearGradient id="fujiSnow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe7c7" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#ff7eb6" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="gridLine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.5"/>
+      <stop offset="45%" stop-color="#ff2e88" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff8eb"/>
+      <stop offset="55%" stop-color="#ffd6e7"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#ff2e88" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#ffb74d" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <linearGradient id="leftVeil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#090517" stop-opacity="0.78"/>
+      <stop offset="68%" stop-color="#140826" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#140826" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7eb6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff9973" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="cyanAmbient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.1"/>
+      <stop offset="65%" stop-color="#00f0ff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#090517" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="360" rx="18"/>
+    </clipPath>
+
+    <clipPath id="sunClip">
+      <circle cx="835" cy="212" r="112"/>
+    </clipPath>
+
+    <filter id="glowPink" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="360">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowCyan" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="360">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowGold" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="360">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Sunset Sky -->
+    <rect width="1200" height="360" fill="url(#sunsetSky)"/>
+
+    <!-- Warm Sunset Glow & Halo -->
+    <ellipse cx="835" cy="214" rx="285" ry="190" fill="url(#sunHalo)">
+      <animate attributeName="opacity" values="0.82;1;0.82" dur="5.2s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="220" cy="150" rx="340" ry="200" fill="url(#cyanAmbient)"/>
+
+    <!-- Twilight Stars (upper sky) -->
+    <g fill="#fff4e6">
+      <circle cx="72" cy="40" r="1.2" opacity="0.65"/>
+      <circle cx="164" cy="26" r="1.0" opacity="0.5"/>
+      <circle cx="272" cy="58" r="1.3" opacity="0.7"/>
+      <circle cx="395" cy="30" r="1.1" opacity="0.6"/>
+      <circle cx="512" cy="48" r="1.4" opacity="0.75"/>
+      <circle cx="628" cy="26" r="1.0" opacity="0.5"/>
+      <circle cx="745" cy="42" r="1.3" opacity="0.7"/>
+      <circle cx="960" cy="34" r="1.4" opacity="0.75"/>
+      <circle cx="1062" cy="56" r="1.0" opacity="0.55"/>
+      <circle cx="1142" cy="30" r="1.2" opacity="0.65"/>
+    </g>
+
+    <!-- Soft Sunset Cloud Streaks -->
+    <g>
+      <rect x="460" y="114" width="240" height="7" rx="3.5" fill="url(#cloudGrad)" opacity="0.7"/>
+      <rect x="530" y="148" width="210" height="5" rx="2.5" fill="url(#cloudGrad)" opacity="0.55"/>
+      <rect x="920" y="102" width="220" height="8" rx="4" fill="url(#cloudGrad)" opacity="0.65"/>
+      <rect x="980" y="138" width="180" height="5" rx="2.5" fill="url(#cloudGrad)" opacity="0.5"/>
+      <rect x="330" y="172" width="190" height="6" rx="3" fill="url(#cloudGrad)" opacity="0.45"/>
+    </g>
+
+    <!-- Giant Striped Neon Sunset Sun -->
+    <g clip-path="url(#sunClip)">
+      <circle cx="835" cy="212" r="112" fill="url(#sunGrad)"/>
+      <rect x="715" y="198" width="240" height="4" fill="#681c4f" opacity="0.88"/>
+      <rect x="715" y="213" width="240" height="5" fill="#7c2053" opacity="0.9"/>
+      <rect x="715" y="229" width="240" height="6" fill="#922656" opacity="0.92"/>
+      <rect x="715" y="247" width="240" height="7" fill="#ab2c59" opacity="0.94"/>
+    </g>
+
+    <!-- Subtle Flying Birds Silhouette -->
+    <g fill="none" stroke="#240b30" stroke-width="1.6" stroke-linecap="round" opacity="0.75">
+      <path d="M685 112 Q691 106 697 112 Q703 106 709 112"/>
+      <path d="M716 126 Q720 121 724 126 Q728 121 732 126"/>
+      <path d="M752 104 Q756 99 760 104 Q764 99 768 104"/>
+    </g>
+
+    <!-- Distant Tokyo Skyline + Five-Story Pagoda Silhouette -->
+    <g fill="#160824">
+      <!-- City buildings left of Fuji -->
+      <rect x="498" y="222" width="22" height="48"/>
+      <rect x="524" y="196" width="19" height="74"/>
+      <rect x="548" y="212" width="28" height="58"/>
+      <rect x="582" y="182" width="20" height="88"/>
+      <line x1="592" y1="154" x2="592" y2="184" stroke="#160824" stroke-width="2"/>
+      <circle cx="592" cy="153" r="2.2" fill="#ff2e88" filter="url(#glowPink)">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Classic Five-Story Pagoda Silhouette -->
+      <g transform="translate(618, 152)">
+        <line x1="22" y1="0" x2="22" y2="26" stroke="#160824" stroke-width="2.2"/>
+        <path d="M8 28 Q22 21 36 28 L33 34 L11 34 Z"/>
+        <rect x="13" y="34" width="18" height="10"/>
+        <path d="M5 45 Q22 38 39 45 L35 52 L9 52 Z"/>
+        <rect x="12" y="52" width="20" height="11"/>
+        <path d="M2 64 Q22 57 42 64 L38 71 L6 71 Z"/>
+        <rect x="11" y="71" width="22" height="12"/>
+        <path d="M0 84 Q22 76 44 84 L40 92 L4 92 Z"/>
+        <rect x="9" y="92" width="26" height="26"/>
+        <!-- Glowing warm pagoda window hints -->
+        <rect x="19" y="37" width="6" height="3" fill="#ffd166" opacity="0.8"/>
+        <rect x="18" y="56" width="8" height="3" fill="#ff9955" opacity="0.8"/>
+        <rect x="18" y="75" width="8" height="3" fill="#ffd166" opacity="0.8"/>
+      </g>
+
+      <!-- City buildings right of Fuji -->
+      <rect x="992" y="198" width="24" height="72"/>
+      <rect x="1020" y="170" width="28" height="100"/>
+      <rect x="1054" y="190" width="20" height="80"/>
+      <rect x="1080" y="160" width="32" height="110"/>
+      <rect x="1118" y="182" width="22" height="88"/>
+      <rect x="1146" y="154" width="54" height="116"/>
+      <line x1="1096" y1="128" x2="1096" y2="162" stroke="#160824" stroke-width="2"/>
+      <circle cx="1096" cy="127" r="2" fill="#00f0ff" filter="url(#glowCyan)">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Warm & Neon City Windows -->
+    <g opacity="0.85">
+      <rect x="530" y="206" width="3" height="2" fill="#ffd166"/>
+      <rect x="530" y="218" width="3" height="2" fill="#00f0ff"/>
+      <rect x="588" y="196" width="4" height="2" fill="#ffd166"/>
+      <rect x="588" y="208" width="4" height="2" fill="#ff2e88"/>
+      <rect x="1027" y="184" width="4" height="2" fill="#ffd166"/>
+      <rect x="1036" y="196" width="4" height="2" fill="#00f0ff"/>
+      <rect x="1088" y="176" width="5" height="2" fill="#ff7eb6"/>
+      <rect x="1098" y="192" width="4" height="2" fill="#ffd166"/>
+      <rect x="1088" y="210" width="5" height="2" fill="#00f0ff"/>
+      <rect x="1156" y="172" width="4" height="2" fill="#ffd166"/>
+      <rect x="1168" y="188" width="4" height="2" fill="#ff2e88"/>
+      <rect x="1156" y="206" width="4" height="2" fill="#00f0ff"/>
+    </g>
+
+    <!-- Mount Fuji -->
+    <path d="M590 270 L734 190 L792 132 L826 128 L844 132 L904 192 L1052 270 Z" fill="url(#fujiGrad)"/>
+    <path d="M792 132 L826 128 L844 132 L870 158 L854 155 L842 165 L829 151 L814 164 L800 154 L782 159 Z" fill="url(#fujiSnow)"/>
+    <path d="M590 270 L734 190 L792 132 L826 128 L844 132 L904 192 L1052 270" fill="none" stroke="#ff9973" stroke-width="1.3" opacity="0.55"/>
+
+    <!-- Reflecting Sunset Water Plane -->
+    <rect x="0" y="268" width="1200" height="92" fill="url(#water)"/>
+    <line x1="0" y1="268" x2="1200" y2="268" stroke="#ffb74d" stroke-width="1.8" opacity="0.88" filter="url(#glowGold)"/>
+
+    <!-- Perspective Cyber Grid on Water -->
+    <g stroke="url(#gridLine)" stroke-width="0.9">
+      <line x1="0" y1="286" x2="1200" y2="286"/>
+      <line x1="0" y1="310" x2="1200" y2="310"/>
+      <line x1="0" y1="340" x2="1200" y2="340"/>
+      <line x1="835" y1="268" x2="160" y2="360"/>
+      <line x1="835" y1="268" x2="400" y2="360"/>
+      <line x1="835" y1="268" x2="625" y2="360"/>
+      <line x1="835" y1="268" x2="835" y2="360"/>
+      <line x1="835" y1="268" x2="1045" y2="360"/>
+      <line x1="835" y1="268" x2="1260" y2="360"/>
+    </g>
+
+    <!-- Sunset Water Reflection Ripples -->
+    <g>
+      <rect x="752" y="274" width="166" height="3.2" rx="1.6" fill="#ffd166" opacity="0.58"/>
+      <rect x="774" y="284" width="122" height="3" rx="1.5" fill="#ff9955" opacity="0.48"/>
+      <rect x="742" y="295" width="186" height="2.6" rx="1.3" fill="#ff2e88" opacity="0.42"/>
+      <rect x="790" y="307" width="90" height="2.4" rx="1.2" fill="#ffd166" opacity="0.42"/>
+      <rect x="768" y="321" width="134" height="2" rx="1" fill="#00f0ff" opacity="0.34"/>
+      <rect x="810" y="336" width="50" height="2" rx="1" fill="#ff7eb6" opacity="0.4"/>
+    </g>
+
+    <!-- Iconic Neon Torii Gate (no text/kanji) -->
+    <g transform="translate(888, 128)" filter="url(#glowPink)">
+      <!-- Water reflection -->
+      <g opacity="0.22" transform="translate(0, 280) scale(1, -0.45)">
+        <rect x="34" y="24" width="10" height="118" fill="#ff2e88"/>
+        <rect x="116" y="24" width="10" height="118" fill="#ff2e88"/>
+        <path d="M0 10 Q80 28 160 10 L154 22 Q80 38 6 22 Z" fill="#ff2e88"/>
+      </g>
+      <!-- Outer Pillars -->
+      <rect x="34" y="28" width="11" height="116" fill="#18061a" stroke="#ff3b93" stroke-width="2.1"/>
+      <rect x="115" y="28" width="11" height="116" fill="#18061a" stroke="#ff3b93" stroke-width="2.1"/>
+      <!-- Lower Beam (Nuki) -->
+      <rect x="14" y="54" width="132" height="9" rx="2" fill="#18061a" stroke="#ff3b93" stroke-width="2.1"/>
+      <!-- Center Tablet with minimalist neon diamond emblem -->
+      <rect x="72" y="28" width="16" height="28" rx="1.5" fill="#18061a" stroke="#ffd166" stroke-width="1.6"/>
+      <polygon points="80,35 84.5,42 80,49 75.5,42" fill="#ffd166"/>
+      <!-- Curved Top Beam (Kasagi) -->
+      <path d="M0 12 Q80 30 160 12 L152 25 Q80 41 8 25 Z" fill="#1c061f" stroke="#ff3b93" stroke-width="2.3"/>
+      <path d="M8 25 Q80 41 152 25 L148 31 Q80 46 12 31 Z" fill="#ff7eb6" opacity="0.65"/>
+      <!-- Base Pedestals -->
+      <rect x="29" y="138" width="21" height="6" rx="1" fill="#0d0514" stroke="#00f0ff" stroke-width="1.2"/>
+      <rect x="110" y="138" width="21" height="6" rx="1" fill="#0d0514" stroke="#00f0ff" stroke-width="1.2"/>
+    </g>
+
+    <!-- Sakura Branches -->
+    <g stroke="#290e2e" stroke-linecap="round" fill="none">
+      <path d="M-10 40 Q88 66 178 26 Q232 6 286 14" stroke-width="5"/>
+      <path d="M98 52 Q148 80 206 76" stroke-width="3"/>
+      <path d="M1072 -4 Q1096 44 1152 62 Q1178 70 1210 56" stroke-width="4.5"/>
+    </g>
+    <!-- Glowing Sakura Blossoms -->
+    <g fill="#ff8fc7" filter="url(#glowPink)">
+      <circle cx="88" cy="52" r="7"/>
+      <circle cx="96" cy="46" r="5" fill="#ffd4e8"/>
+      <circle cx="152" cy="70" r="6"/>
+      <circle cx="176" cy="28" r="7.5"/>
+      <circle cx="204" cy="76" r="5.5" fill="#ffc4e0"/>
+      <circle cx="242" cy="18" r="5"/>
+      <circle cx="1114" cy="46" r="7"/>
+      <circle cx="1152" cy="62" r="6" fill="#ffd4e8"/>
+      <circle cx="1182" cy="56" r="5"/>
+    </g>
+
+    <!-- Drifting Sakura Petals -->
+    <g fill="#ffb0d8">
+      <ellipse cx="420" cy="108" rx="4.5" ry="2.2" transform="rotate(28 420 108)" opacity="0.82">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 24 38; 42 76" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.88;0" dur="7s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="645" cy="74" rx="4" ry="2" transform="rotate(-18 645 74)" opacity="0.75">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -20 44; -34 88" dur="8.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.82;0" dur="8.4s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="520" cy="176" rx="3.8" ry="1.9" transform="rotate(42 520 176)" opacity="0.78">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 28 34; 52 70" dur="6.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.78;0" dur="6.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="1058" cy="96" rx="4.2" ry="2.1" transform="rotate(-35 1058 96)" opacity="0.82">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -26 40; -44 78" dur="7.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="7.8s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <!-- Left Readability Gradient Veil -->
+    <rect x="0" y="0" width="660" height="360" fill="url(#leftVeil)"/>
+
+    <!-- Minimal Vertical Accent Bar (no kanji) -->
+    <g>
+      <line x1="48" y1="88" x2="48" y2="178" stroke="#ff2e88" stroke-width="2" opacity="0.8" filter="url(#glowPink)"/>
+      <circle cx="48" cy="196" r="3.5" fill="#ffd166" filter="url(#glowGold)"/>
+      <line x1="48" y1="214" x2="48" y2="278" stroke="#00f0ff" stroke-width="2" opacity="0.75" filter="url(#glowCyan)"/>
+    </g>
+
+    <!-- Main Typography (Latin only) -->
+    <g transform="translate(84, 134)">
+      <rect x="0" y="-28" width="232" height="24" rx="12" fill="rgba(255,183,77,0.12)" stroke="#ffb74d" stroke-width="1" stroke-opacity="0.72"/>
+      <circle cx="14" cy="-16" r="3.5" fill="#ffd166" filter="url(#glowGold)"/>
+      <text x="26" y="-12" fill="#ffe6b3" font-family="JetBrains Mono, Consolas, monospace" font-size="11.2" letter-spacing="1.4">NEO-TOKYO // SUNSET</text>
+
+      <text x="0" y="54" fill="url(#titleGrad)" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5" filter="url(#glowCyan)">compotik2</text>
+
+      <text x="2" y="90" fill="#ff99c8" font-family="JetBrains Mono, Consolas, monospace" font-size="17.5" font-weight="500" letter-spacing="0.8">Python · AI · Telegram Bots</text>
+
+      <text x="2" y="122" fill="#ece5ff" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" opacity="0.94">&gt; self-evolving bots &amp; neon craft_</text>
+    </g>
+
+    <!-- Minimal Geometric Sun-Wave Seal (bottom-right, no kanji) -->
+    <g transform="translate(1118, 286)">
+      <rect width="46" height="46" rx="10" fill="rgba(255,46,136,0.16)" stroke="#ff7eb6" stroke-width="1.8" filter="url(#glowPink)"/>
+      <circle cx="23" cy="21" r="8" fill="#ffd166" opacity="0.92"/>
+      <line x1="10" y1="27" x2="36" y2="27" stroke="#090517" stroke-width="2.2"/>
+      <path d="M10 32 Q16.5 28 23 32 T36 32" fill="none" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Neon Border Frame -->
+    <rect x="1" y="1" width="1198" height="358" rx="17" fill="none" stroke="url(#borderGlow)" stroke-width="2" opacity="0.82"/>
+  </g>
+</svg>
