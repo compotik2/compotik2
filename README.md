@@ -24,6 +24,10 @@
 
 <img src="./projects.svg" width="100%" alt="Featured Projects" />
 
+<br/>
+
+<img src="./terminal.svg" width="100%" alt="Cyber Terminal and Lo-Fi Radio" />
+
 </div>
 
 ---
@@ -37,8 +41,8 @@
 ![Media](https://img.shields.io/badge/Media-Qt_%2B_FFmpeg-00F0FF?style=flat-square&labelColor=120821)
 ![Style](https://img.shields.io/badge/Aesthetic-Tokyo_Sunset_Neon-A855F7?style=flat-square&labelColor=120821)
 
-<br/>
+<br/><br/>
 
-<sub>inspired by EMO & Tokyo sunset</sub>
+<img src="./footer.svg" width="100%" alt="Tokyo Sunset Neon Waves" />
 
 </div>
