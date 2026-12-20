@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="1200" height="225" role="img" aria-label="compotik2 Cyber Terminal and Lo-Fi Radio">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140926"/>
+      <stop offset="60%" stop-color="#0d0719"/>
+      <stop offset="100%" stop-color="#1a0a2e"/>
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff3b93" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ffb74d" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="eqBar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ff3b93"/>
+      <stop offset="55%" stop-color="#ffb74d"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="eqBarAlt" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="55%" stop-color="#ff3b93"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="225">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="clip">
+      <rect x="8" y="8" width="1184" height="209" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Terminal surface -->
+    <rect x="8" y="8" width="1184" height="209" rx="16" fill="url(#termBg)"/>
+    <!-- Subtle top header bar -->
+    <rect x="8" y="8" width="1184" height="36" fill="#1d0e35" opacity="0.9"/>
+    <line x1="8" y1="44" x2="1192" y2="44" stroke="#ff3b93" stroke-opacity="0.28" stroke-width="1"/>
+
+    <!-- Window dots -->
+    <circle cx="34" cy="26" r="5.5" fill="#ff3b93"/>
+    <circle cx="54" cy="26" r="5.5" fill="#ffd166"/>
+    <circle cx="74" cy="26" r="5.5" fill="#00f0ff"/>
+
+    <text x="98" y="30" fill="#bfb5d8" font-family="JetBrains Mono, Consolas, monospace" font-size="12" letter-spacing="0.4">compotik2@neo-tokyo: ~/workspace</text>
+
+    <!-- Online pill on right -->
+    <rect x="1062" y="16" width="108" height="20" rx="10" fill="#00f0ff" fill-opacity="0.1" stroke="#00f0ff" stroke-opacity="0.5"/>
+    <circle cx="1076" cy="26" r="3.5" fill="#39ff9f" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1086" y="30" fill="#baffdf" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" letter-spacing="0.8">ONLINE</text>
+
+    <!-- Left column: CLI output -->
+    <g font-family="JetBrains Mono, Consolas, monospace" font-size="13.5">
+      <text x="34" y="76" fill="#ff3b93" font-weight="700">$</text>
+      <text x="50" y="76" fill="#f7f1ff">compotik2 --status</text>
+
+      <text x="34" y="106" fill="#ffb74d">&gt;</text>
+      <text x="54" y="106" fill="#7f749e">stack     </text>
+      <text x="148" y="106" fill="#a8f9ff">Python · aiogram · Gemini AI</text>
+
+      <text x="34" y="132" fill="#ffb74d">&gt;</text>
+      <text x="54" y="132" fill="#7f749e">skills/   </text>
+      <text x="148" y="132" fill="#f0e8ff">self-evolving command engine</text>
+      <text x="418" y="132" fill="#39ff9f">[ACTIVE]</text>
+
+      <text x="34" y="158" fill="#ffb74d">&gt;</text>
+      <text x="54" y="158" fill="#7f749e">video     </text>
+      <text x="148" y="158" fill="#f0e8ff">Qt + FFmpeg desktop pipeline</text>
+      <text x="418" y="158" fill="#00f0ff">[READY]</text>
+
+      <text x="34" y="184" fill="#ffb74d">&gt;</text>
+      <text x="54" y="184" fill="#7f749e">mood      </text>
+      <text x="148" y="184" fill="#ffc4e0">Tokyo sunset &amp; neon synth</text>
+      <rect x="418" y="172" width="8.5" height="15" rx="1" fill="#ffd166" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="766" y1="60" x2="766" y2="198" stroke="#ff3b93" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 5"/>
+
+    <!-- Right column: Lo-Fi Neon Radio Card -->
+    <g transform="translate(800, 62)">
+      <!-- Glowing Mini Cassette / Sun Disc -->
+      <circle cx="28" cy="24" r="20" fill="#ff3b93" fill-opacity="0.14" stroke="#ff3b93" stroke-opacity="0.65" stroke-width="1.4"/>
+      <circle cx="28" cy="24" r="10" fill="#ffd166" opacity="0.9">
+        <animate attributeName="r" values="9;11;9" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="28" cy="24" r="3" fill="#140926"/>
+
+      <text x="62" y="18" fill="#ff99c8" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" letter-spacing="1.4">NOW PLAYING</text>
+      <text x="62" y="38" fill="#f7f1ff" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="17" font-weight="700">Neon Sunset Lo-Fi</text>
+      <text x="62" y="54" fill="#9c92bc" font-family="JetBrains Mono, Consolas, monospace" font-size="11">Midnight Tokyo Radio · 84 BPM</text>
+
+      <!-- Animated Equalizer Bars -->
+      <g transform="translate(0, 74)">
+        <rect x="0" y="30" width="12" height="26" rx="4" fill="url(#eqBar)">
+          <animate attributeName="height" values="14;42;20;36;14" dur="1.3s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="42;14;36;20;42" dur="1.3s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="22" y="16" width="12" height="40" rx="4" fill="url(#eqBarAlt)">
+          <animate attributeName="height" values="38;18;48;24;38" dur="1.1s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="18;38;8;32;18" dur="1.1s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="44" y="24" width="12" height="32" rx="4" fill="url(#eqBar)">
+          <animate attributeName="height" values="26;50;16;34;26" dur="1.45s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="30;6;40;22;30" dur="1.45s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="66" y="10" width="12" height="46" rx="4" fill="url(#eqBarAlt)">
+          <animate attributeName="height" values="46;20;38;52;46" dur="1.2s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="10;36;18;4;10" dur="1.2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="88" y="26" width="12" height="30" rx="4" fill="url(#eqBar)">
+          <animate attributeName="height" values="22;44;14;38;22" dur="1.35s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="34;12;42;18;34" dur="1.35s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="110" y="14" width="12" height="42" rx="4" fill="url(#eqBarAlt)">
+          <animate attributeName="height" values="42;24;52;18;42" dur="1.05s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="14;32;4;38;14" dur="1.05s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="132" y="22" width="12" height="34" rx="4" fill="url(#eqBar)">
+          <animate attributeName="height" values="30;14;40;26;30" dur="1.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="26;42;16;30;26" dur="1.5s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="154" y="12" width="12" height="44" rx="4" fill="url(#eqBarAlt)">
+          <animate attributeName="height" values="44;26;18;48;44" dur="1.28s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="12;30;38;8;12" dur="1.28s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="176" y="28" width="12" height="28" rx="4" fill="url(#eqBar)">
+          <animate attributeName="height" values="20;46;24;14;20" dur="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="36;10;32;42;36" dur="1.4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="198" y="18" width="12" height="38" rx="4" fill="url(#eqBarAlt)">
+          <animate attributeName="height" values="36;16;44;28;36" dur="1.15s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="20;40;12;28;20" dur="1.15s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="220" y="24" width="12" height="32" rx="4" fill="url(#eqBar)">
+          <animate attributeName="height" values="28;48;18;36;28" dur="1.32s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="28;8;38;20;28" dur="1.32s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="242" y="16" width="12" height="40" rx="4" fill="url(#eqBarAlt)">
+          <animate attributeName="height" values="38;20;34;16;38" dur="1.22s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="18;36;22;40;18" dur="1.22s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="264" y="28" width="12" height="28" rx="4" fill="url(#eqBar)">
+          <animate attributeName="height" values="18;38;14;32;18" dur="1.48s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="38;18;42;24;38" dur="1.48s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="286" y="20" width="12" height="36" rx="4" fill="url(#eqBarAlt)">
+          <animate attributeName="height" values="32;16;44;22;32" dur="1.18s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="24;40;12;34;24" dur="1.18s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="308" y="30" width="12" height="26" rx="4" fill="url(#eqBar)">
+          <animate attributeName="height" values="22;36;12;28;22" dur="1.36s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="34;20;44;28;34" dur="1.36s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="330" y="24" width="12" height="32" rx="4" fill="url(#eqBarAlt)">
+          <animate attributeName="height" values="24;42;18;34;24" dur="1.26s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="32;14;38;22;32" dur="1.26s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Tiny timeline progress -->
+      <rect x="0" y="138" width="342" height="3" rx="1.5" fill="#2a1945"/>
+      <rect x="0" y="138" width="180" height="3" rx="1.5" fill="url(#frameGrad)">
+        <animate attributeName="width" values="90;295;90" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Border -->
+    <rect x="8.8" y="8.8" width="1182.4" height="207.4" rx="15.2" fill="none" stroke="url(#frameGrad)" stroke-width="1.5"/>
+  </g>
+</svg>
