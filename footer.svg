@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="1200" height="108" role="img" aria-label="Tokyo Sunset Neon Waves Footer">
+  <defs>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff3b93" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ffb74d" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#ff3b93" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="wave3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#56144f"/>
+      <stop offset="50%" stop-color="#99245e"/>
+      <stop offset="100%" stop-color="#1e0b2e"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect width="1200" height="108" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fc)">
+    <!-- Back drifting neon wave -->
+    <path d="M0 54 Q150 20 300 54 T600 54 T900 54 T1200 54 T1500 54 V108 H0 Z" fill="url(#wave1)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-300 0;0 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <!-- Middle drifting wave -->
+    <path d="M0 64 Q150 92 300 64 T600 64 T900 64 T1200 64 T1500 64 V108 H0 Z" fill="url(#wave2)">
+      <animateTransform attributeName="transform" type="translate" values="-300 0;0 0;-300 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <!-- Front deep sunset wave -->
+    <path d="M0 78 Q200 56 400 78 T800 78 T1200 78 T1600 78 V108 H0 Z" fill="url(#wave3)" opacity="0.92">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-400 0;0 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Drifting glowing firefly / sakura sparks -->
+    <circle cx="180" cy="36" r="2.2" fill="#ffd166" opacity="0.8">
+      <animate attributeName="cy" values="42;24;42" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="480" cy="28" r="2" fill="#ff7eb6" opacity="0.75">
+      <animate attributeName="cy" values="36;18;36" dur="4.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="32" r="2.3" fill="#00f0ff" opacity="0.8">
+      <animate attributeName="cy" values="38;20;38" dur="3.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1020" cy="26" r="2" fill="#ffd166" opacity="0.75">
+      <animate attributeName="cy" values="34;18;34" dur="5.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle centered tagline -->
+    <text x="600" y="96" text-anchor="middle" fill="#ffe7f3" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" letter-spacing="1.6" opacity="0.9">
+      INSPIRED BY EMO  ·  TOKYO SUNSET  ·  BUILD COOL THINGS
+    </text>
+  </g>
+</svg>
