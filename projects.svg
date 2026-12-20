@@ -61,8 +61,6 @@
     <text x="136" y="166" text-anchor="middle" fill="#ffc4e0" font-family="JetBrains Mono, Consolas, monospace" font-size="11">Qt</text>
     <rect x="172" y="150" width="78" height="24" rx="8" fill="#ffd166" fill-opacity="0.12" stroke="#ffd166" stroke-opacity="0.48"/>
     <text x="211" y="166" text-anchor="middle" fill="#ffe7a8" font-family="JetBrains Mono, Consolas, monospace" font-size="11">FFmpeg</text>
-    <rect x="258" y="150" width="68" height="24" rx="8" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.5"/>
-    <text x="292" y="166" text-anchor="middle" fill="#e2c8ff" font-family="JetBrains Mono, Consolas, monospace" font-size="11">Swift</text>
   </g>
 
   <!-- Card 3: Gemini Assistant -->
