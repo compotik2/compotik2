@@ -12,7 +12,6 @@
 ![Gemini](https://img.shields.io/badge/Gemini-120821?style=for-the-badge&logo=google&logoColor=FFD166)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-120821?style=for-the-badge&logo=ffmpeg&logoColor=FF9955)
 ![Qt](https://img.shields.io/badge/Qt-120821?style=for-the-badge&logo=qt&logoColor=39FF9F)
-![Swift](https://img.shields.io/badge/Swift-120821?style=for-the-badge&logo=swift&logoColor=FF5D73)
 ![Railway](https://img.shields.io/badge/Railway-120821?style=for-the-badge&logo=railway&logoColor=A855F7)
 
 </div>
