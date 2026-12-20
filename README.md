@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Неоновый японский закат: Тории, Фудзи, пагода и сакура -->
-<img src="./banner.svg" width="100%" alt="compotik2 Japanese Sunset Neon Banner" />
+<img src="./banner.png" width="100%" alt="compotik2 Japanese Sunset Neon Banner" />
 
 # Hi, I'm **compotik2**
 
